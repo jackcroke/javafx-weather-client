@@ -1,0 +1,25 @@
+# API configuration
+.env
+.env.local
+.env.development
+.env.production
+
+# Maven and Java build output
+target/
+*.class
+
+# IDE state
+.idea/
+.vscode/
+.project
+.classpath
+.settings/
+*.iml
+*.iws
+*.ipr
+
+# Operating-system and editor files
+.DS_Store
+*.swp
+~$*
+
